@@ -1,0 +1,13 @@
+Debug/
+Release/
+build/
+
+.settings/
+
+*.swp
+*.bak
+*.tmp
+
+*.log
+*.bin
+*.elf
